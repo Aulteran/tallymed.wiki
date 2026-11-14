@@ -1,0 +1,1 @@
+**TallyMed** · Medical expenses, accounted for. · Pre-release software: use fabricated data until a release says otherwise. · [Source](https://github.com/Aulteran/tallymed) · [Site](https://aulteran.github.io/tallymed/) · [Licence: AGPL-3.0-only](Licence) · [Report a security issue](Security-Model#reporting-a-vulnerability)
